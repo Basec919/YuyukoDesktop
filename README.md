@@ -4,6 +4,24 @@
 
 > 本项目是《东方 Project》的非官方二次创作。角色图像、动画制作和程序开发使用了生成式 AI 辅助。真人配音由使用者自行录制或导入，发布包不含个人录音。
 
+## 动作展示
+
+| 摸摸头 | 要抱抱 | 东张西望 |
+| :---: | :---: | :---: |
+| <img src="assets/headpat.gif" width="190" alt="幽幽子伸头享受抚摸"> | <img src="assets/hug.gif" width="190" alt="幽幽子伸出双手，歪头要抱抱"> | <img src="assets/look.gif" width="190" alt="幽幽子好奇地左右张望"> |
+
+<details>
+<summary>看她跑起来，趴在窗口边探头</summary>
+
+<p align="center">
+  <img src="assets/run.gif" width="430" alt="幽幽子在桌面上奔跑">
+</p>
+<p align="center">
+  <img src="assets/window-peek.gif" width="430" alt="幽幽子从窗口四边探头挥手">
+</p>
+
+</details>
+
 ## 下载
 
 | 版本 | 下载 | 怎么打开 |
