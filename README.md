@@ -10,6 +10,10 @@
 | :---: | :---: | :---: |
 | <img src="assets/headpat.gif" width="190" alt="幽幽子伸头享受抚摸"> | <img src="assets/hug.gif" width="190" alt="幽幽子伸出双手，歪头要抱抱"> | <img src="assets/look.gif" width="190" alt="幽幽子好奇地左右张望"> |
 
+| 吃鲷鱼烧 | 跳舞 | 跳起来抓鼠标 |
+| :---: | :---: | :---: |
+| <img src="assets/meal.gif" width="190" alt="幽幽子从袖子里掏出鲷鱼烧，开心地咬了一口"> | <img src="assets/dance.gif" width="190" alt="幽幽子左右摆袖，跟着节拍跳舞"> | <img src="assets/catch.gif" width="190" alt="幽幽子跳起来抓到鼠标，落地后伸头等摸摸"> |
+
 <details>
 <summary>看她跑起来，趴在窗口边探头</summary>
 
