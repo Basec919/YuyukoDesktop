@@ -9,7 +9,7 @@
 | 版本 | 下载 | 怎么打开 |
 | --- | --- | --- |
 | Windows x64 · 桌面悬浮 | [Windows 压缩包](https://github.com/Basec919/YuyukoDesktop/releases/latest/download/YuyukoDesktop-Windows-x64.zip) | 完整解压后，双击 `Yuyuko-Start.cmd` |
-| Mac 等设备 · 浏览器互动 | [离线网页压缩包](https://github.com/Basec919/YuyukoDesktop/releases/latest/download/Yuyuko-Mac-Browser.zip) | 解压后，用浏览器打开 `Yuyuko-teatime.html` |
+| Mac 等设备 · 浏览器互动 | [离线网页压缩包](https://github.com/Basec919/YuyukoDesktop/releases/latest/download/Yuyuko-Mac-Browser-Voice.zip) | 解压后，用浏览器打开 `Yuyuko-teatime.html` |
 
 两个版本都可以离线玩，无需登录。Mac 版在浏览器窗口里运行，尚未在 Mac 真机上测试。
 
@@ -22,6 +22,8 @@
 ## 真人配音
 
 Windows 版右键点击桌宠，打开「真人配音…」，选择「空闲轻蹭」「护住点心」或「开饭」。点击「开始录音」和「停止并保存」，也可导入 PCM WAV。试听后，回到右键菜单勾选「播放已录制的真人配音」。录音保存在当前 Windows 用户的本机目录。
+
+浏览器版点击「真人配音」，选择动作后录音或导入音频，再勾选「互动时播放真人配音」。单段最长 30 秒，最大 12 MB。如果浏览器无法使用麦克风，可以导入 WAV。录音仅保存在本机浏览器中，每次重新打开页面都需要勾选播放选项。
 
 ## Windows 桌宠开关
 
